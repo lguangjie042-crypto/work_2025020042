@@ -1,0 +1,8 @@
+<launch>
+  <group ns="sim1">
+    <node pkg="turtlesim" type="turtlesim_node" name="sim" output="screen"/>
+  </group>
+  <group ns="sim2">
+    <node pkg="turtlesim" type="turtlesim_node" name="sim" output="screen"/>
+  </group>
+</launch>
