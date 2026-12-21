@@ -1,0 +1,38 @@
+{
+  "A-B": {
+    "candidates": 996,
+    "kept": 526,
+    "rejected": 470,
+    "keep_ratio": 0.5281124497991968,
+    "displacement_median_px": 7.532959938049316,
+    "displacement_mean_px": 20.392805099487305,
+    "displacement_min_px": 0.0,
+    "displacement_max_px": 568.9696655273438,
+    "hamming_median_kept": 27.0,
+    "kept_a_points_bbox": [
+      33.0,
+      32.0,
+      607.0,
+      393.1546630859375
+    ],
+    "frame_gap": 12
+  },
+  "A-C": {
+    "candidates": 996,
+    "kept": 429,
+    "rejected": 567,
+    "keep_ratio": 0.4307228915662651,
+    "displacement_median_px": 14.142135620117188,
+    "displacement_mean_px": 45.78802490234375,
+    "displacement_min_px": 0.0,
+    "displacement_max_px": 612.394775390625,
+    "hamming_median_kept": 32.0,
+    "kept_a_points_bbox": [
+      36.0,
+      32.0,
+      604.0,
+      393.1546630859375
+    ],
+    "frame_gap": 37
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "nfeatures1000": {
+    "keypoints": {
+      "A": 996,
+      "B": 984,
+      "C": 954
+    },
+    "orb_params": {
+      "nfeatures": 1000,
+      "WTA_K": 2,
+      "scaleFactor": 1.2000000476837158,
+      "nlevels": 8,
+      "patchSize": 31,
+      "fastThreshold": 20
+    },
+    "A-B": {
+      "candidates": 996,
+      "kept": 526,
+      "rejected": 470,
+      "keep_ratio": 0.5281124497991968,
+      "displacement_median_px": 7.532959938049316,
+      "displacement_mean_px": 20.392805099487305,
+      "displacement_min_px": 0.0,
+      "displacement_max_px": 568.9696655273438,
+      "hamming_median_kept": 27.0,
+      "kept_a_points_bbox": [
+        33.0,
+        32.0,
+        607.0,
+        393.1546630859375
+      ],
+      "kept_disp_over_30px": 35,
+      "kept_disp_over_30px_ratio": 0.06653992395437262
+    },
+    "A-C": {
+      "candidates": 996,
+      "kept": 429,
+      "rejected": 567,
+      "keep_ratio": 0.4307228915662651,
+      "displacement_median_px": 14.142135620117188,
+      "displacement_mean_px": 45.78802490234375,
+      "displacement_min_px": 0.0,
+      "displacement_max_px": 612.394775390625,
+      "hamming_median_kept": 32.0,
+      "kept_a_points_bbox": [
+        36.0,
+        32.0,
+        604.0,
+        393.1546630859375
+      ],
+      "kept_disp_over_30px": 149,
+      "kept_disp_over_30px_ratio": 0.3473193473193473
+    },
+    "reproduces_official_npz_keypoints_and_descriptors": true
+  },
+  "nfeatures500": {
+    "keypoints": {
+      "A": 500,
+      "B": 500,
+      "C": 500
+    },
+    "orb_params": {
+      "nfeatures": 500,
+      "WTA_K": 2,
+      "scaleFactor": 1.2000000476837158,
+      "nlevels": 8,
+      "patchSize": 31,
+      "fastThreshold": 20
+    },
+    "A-B": {
+      "candidates": 500,
+      "kept": 263,
+      "rejected": 237,
+      "keep_ratio": 0.526,
+      "displacement_median_px": 4.636715888977051,
+      "displacement_mean_px": 14.466426849365234,
+      "displacement_min_px": 0.0,
+      "displacement_max_px": 568.9696655273438,
+      "hamming_median_kept": 26.0,
+      "kept_a_points_bbox": [
+        33.0,
+        58.80000305175781,
+        604.0,
+        384.0
+      ],
+      "kept_disp_over_30px": 15,
+      "kept_disp_over_30px_ratio": 0.057034220532319393
+    },
+    "A-C": {
+      "candidates": 500,
+      "kept": 238,
+      "rejected": 262,
+      "keep_ratio": 0.476,
+      "displacement_median_px": 6.084136962890625,
+      "displacement_mean_px": 29.652795791625977,
+      "displacement_min_px": 0.0,
+      "displacement_max_px": 540.0426025390625,
+      "hamming_median_kept": 28.5,
+      "kept_a_points_bbox": [
+        36.0,
+        58.80000305175781,
+        604.0,
+        387.6000061035156
+      ],
+      "kept_disp_over_30px": 65,
+      "kept_disp_over_30px_ratio": 0.27310924369747897
+    }
+  }
+}

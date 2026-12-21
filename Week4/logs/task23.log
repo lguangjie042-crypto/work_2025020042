@@ -1,0 +1,48 @@
+A-B (gap 12): candidates=996 kept=526 rejected=470 keep_ratio=0.5281 disp_median=7.533
+  independent check kept pair idx_a=1 idx_b=64: matrix=34 popcount_table=34
+  example kept: A#1 -> B#64 (hamming 34), B#64 -> A#1 ; A pixel (341.00, 353.00), B pixel (341.00, 349.00)
+  example rejected: A#0 -> B#192 (hamming 66), B#192 -> A#42 ; A pixel (568.00, 315.00), B pixel (597.00, 253.00)
+  match_pairs_ab.csv rows=526; read back first row {'image_a': 'code/frames/frame_0162.png', 'image_b': 'code/frames/frame_0174.png', 'idx_a': '1', 'idx_b': '64', 'u_a': '341.0000', 'v_a': '353.0000', 'u_b': '341.0000', 'v_b': '349.0000', 'hamming': '34'} -> consistent=True
+A-C (gap 37): candidates=996 kept=429 rejected=567 keep_ratio=0.4307 disp_median=14.142
+  independent check kept pair idx_a=1 idx_b=199: matrix=28 popcount_table=28
+  example kept: A#1 -> C#199 (hamming 28), C#199 -> A#1 ; A pixel (341.00, 353.00), C pixel (341.00, 352.00)
+  example rejected: A#0 -> C#344 (hamming 59), C#344 -> A#42 ; A pixel (568.00, 315.00), C pixel (72.00, 268.80)
+  match_pairs.csv rows=429; read back first row {'image_a': 'code/frames/frame_0162.png', 'image_b': 'code/frames/frame_0199.png', 'idx_a': '1', 'idx_b': '199', 'u_a': '341.0000', 'v_a': '353.0000', 'u_b': '341.0000', 'v_b': '352.0000', 'hamming': '28'} -> consistent=True
+{
+  "A-B": {
+    "candidates": 996,
+    "kept": 526,
+    "rejected": 470,
+    "keep_ratio": 0.5281124497991968,
+    "displacement_median_px": 7.532959938049316,
+    "displacement_mean_px": 20.392805099487305,
+    "displacement_min_px": 0.0,
+    "displacement_max_px": 568.9696655273438,
+    "hamming_median_kept": 27.0,
+    "kept_a_points_bbox": [
+      33.0,
+      32.0,
+      607.0,
+      393.1546630859375
+    ],
+    "frame_gap": 12
+  },
+  "A-C": {
+    "candidates": 996,
+    "kept": 429,
+    "rejected": 567,
+    "keep_ratio": 0.4307228915662651,
+    "displacement_median_px": 14.142135620117188,
+    "displacement_mean_px": 45.78802490234375,
+    "displacement_min_px": 0.0,
+    "displacement_max_px": 612.394775390625,
+    "hamming_median_kept": 32.0,
+    "kept_a_points_bbox": [
+      36.0,
+      32.0,
+      604.0,
+      393.1546630859375
+    ],
+    "frame_gap": 37
+  }
+}

@@ -1,0 +1,18 @@
+TypesAndTopicsTuple(msg_types={'sensor_msgs/CameraInfo': 'c9a58c1b0b154e0e6da7578cb991d214', 'sensor_msgs/Image': '060021388200f6f0f447d0fcd9c64743'}, topics={'/ascamera_hp60c_ln_1/rgb/camera_info': TopicTuple(msg_type='sensor_msgs/CameraInfo', message_count=1249, connections=1, frequency=12.303493510626907), '/ascamera_hp60c_ln_1/rgb/image0': TopicTuple(msg_type='sensor_msgs/Image', message_count=1248, connections=1, frequency=12.328428577307225)})
+/ascamera_hp60c_ln_1/rgb/camera_info sensor_msgs/CameraInfo 1249 12.303493510626907
+/ascamera_hp60c_ln_1/rgb/image0 sensor_msgs/Image 1248 12.328428577307225
+images 1248 infos 1249
+img enc Counter({'bgr8': 1248}) sizes Counter({(640, 480, 1920): 1248}) frames Counter({'color0': 1248})
+info ('/ascamera_hp60c_ln_1/rgb/camera_info', 'color0', 640, 480, 'plumb_bob', (573.662048, 0.0, 326.928009, 0.0, 573.2323, 239.873459, 0.0, 0.0, 1.0), (0.0, 0.0, 0.0, 0.0, 0.0)) 1249
+img stamp unique 1248 monotonic True
+info stamp unique 1249 dups []
+images without info []
+infos without image [1797413128897752394]
+first/last img stamp 1797413028249449623 1797413128815114221
+img record time first 1797413028249449623
+162 17633 1797413041316726882 color0 640 480 bgr8 1920 0
+174 17645 1797413042288473581 color0 640 480 bgr8 1920 0
+199 17670 1797413044307722123 color0 640 480 bgr8 1920 0
+extra info seq 18719 1797413128897752394
+info stamps outside image range [1797413128897752394]
+info order first 1797413028249449623 last 1797413128897752394

@@ -1,0 +1,68 @@
+Week4 missing camera_info test log
+time: 2026-12-21 11:17-11:18 CST (container clock showed 03:17-03:18 UTC)
+purpose: 验证 task1_read_extract.py 在被选中的帧缺少同 header.stamp 的 camera_info 时会明确报错并退出。
+
+where: Docker 容器 ros_noetic，source /opt/ros/noetic/setup.bash
+tested script: /tmp/week4_missing_calib_test/code/task1_read_extract.py
+  = 原样复制 /root/Week4/code/task1_read_extract.py，md5 均为 d45a3bdd53db96eed1752e05c410ea8d
+  脚本按自身位置决定输出目录（ROOT = 脚本所在 code/ 的上一级），所以复制到 /tmp 后，输出只会写进 /tmp/week4_missing_calib_test/，不会碰正式结果。
+test bag: /tmp/week4_missing_calib_test/test_missing_A_camera_info.bag
+  由原包复制生成：用 rosbag 逐条读原包并写出，只跳过与 A 帧（第 162 帧，stamp 1797413041316726882）同戳的那 1 条 camera_info。
+  生成后话题计数：image0 1248，camera_info 1248。测试包 sha256 f364c2214a597ae2827063b560b1200ddb2c5e9d889d7c79d88c11f167abb6a1
+original bag: /root/Week4/data/project1_camera_loop.bag 只读，测试前后 sha256 均为
+  800e211820b4312325470c9653a8589960d1f41782dc99062a236a093c36ea1f
+
+--- 对照：同一份脚本副本读原包（确认副本本身能正常跑完） ---
+$ cd /tmp/week4_missing_calib_test
+$ python3 code/task1_read_extract.py /root/Week4/data/project1_camera_loop.bag
+bag: /root/Week4/data/project1_camera_loop.bag
+sha256: 800e211820b4312325470c9653a8589960d1f41782dc99062a236a093c36ea1f
+topics:
+  /ascamera_hp60c_ln_1/rgb/camera_info  sensor_msgs/CameraInfo  1249
+  /ascamera_hp60c_ln_1/rgb/image0  sensor_msgs/Image  1248
+image0 count: 1248  camera_info count: 1249
+images without matching camera_info: []
+camera_info without matching image0 (stamp ns): [1797413128897752394]
+  extra camera_info stamp 1797413128897752394 is after the last image stamp 1797413128815114221
+pairing rule: match by header.stamp exactly; extra camera_info messages that match no image are ignored
+A frame 162 stamp 1797413041316726882 seq 17633 640x480 bgr8 frame_id=color0 keypoints=996 desc=(996, 32) png_lossless=True
+  example keypoint #498 pixel (u=565.92, v=383.04) descriptor[0:8]=[55, 123, 67, 174, 82, 135, 106, 120]
+B frame 174 stamp 1797413042288473581 seq 17645 640x480 bgr8 frame_id=color0 keypoints=984 desc=(984, 32) png_lossless=True
+  example keypoint #492 pixel (u=342.72, v=311.04) descriptor[0:8]=[16, 97, 27, 100, 48, 202, 226, 72]
+C frame 199 stamp 1797413044307722123 seq 17670 640x480 bgr8 frame_id=color0 keypoints=954 desc=(954, 32) png_lossless=True
+  example keypoint #477 pixel (u=332.64, v=213.12) descriptor[0:8]=[84, 238, 156, 55, 168, 40, 70, 190]
+wrote /tmp/week4_missing_calib_test/code/orb_features_abc.npz and frames.json
+orb params: {'nfeatures': 1000, 'scaleFactor': 1.2000000476837158, 'nlevels': 8, 'edgeThreshold': 31, 'firstLevel': 0, 'WTA_K': 2, 'scoreType': 0, 'patchSize': 31, 'fastThreshold': 20}
+exit status: 0
+
+--- 测试：同一份脚本副本读删掉 A 帧标定的测试包 ---
+$ cd /tmp/week4_missing_calib_test
+$ python3 code/task1_read_extract.py /tmp/week4_missing_calib_test/test_missing_A_camera_info.bag
+bag: /tmp/week4_missing_calib_test/test_missing_A_camera_info.bag
+sha256: f364c2214a597ae2827063b560b1200ddb2c5e9d889d7c79d88c11f167abb6a1
+topics:
+  /ascamera_hp60c_ln_1/rgb/camera_info  sensor_msgs/CameraInfo  1248
+  /ascamera_hp60c_ln_1/rgb/image0  sensor_msgs/Image  1248
+image0 count: 1248  camera_info count: 1248
+images without matching camera_info: [162]
+camera_info without matching image0 (stamp ns): [1797413128897752394]
+  extra camera_info stamp 1797413128897752394 is after the last image stamp 1797413128815114221
+pairing rule: match by header.stamp exactly; extra camera_info messages that match no image are ignored
+Traceback (most recent call last):
+  File "code/task1_read_extract.py", line 179, in <module>
+    main()
+  File "code/task1_read_extract.py", line 110, in main
+    raise RuntimeError('frame %d (stamp %d) has no camera_info with the same header.stamp' % (idx, stamp))
+RuntimeError: frame 162 (stamp 1797413041316726882) has no camera_info with the same header.stamp
+exit status: 1
+
+--- 正式结果核对（测试前后 md5 一致） ---
+/root/Week4/code/frames.json: OK
+/root/Week4/code/orb_features_abc.npz: OK
+/root/Week4/imgs/frame_0162_A_keypoints.png: OK
+/root/Week4/imgs/frame_0174_B_keypoints.png: OK
+/root/Week4/imgs/frame_0199_C_keypoints.png: OK
+
+结论：A 帧缺少同戳 camera_info 时，脚本打印
+  RuntimeError: frame 162 (stamp 1797413041316726882) has no camera_info with the same header.stamp
+并以退出码 1 结束，没有写出该帧结果。测试包约 1.1 GB，测完已从容器 /tmp 删除，不放进 Week4。
