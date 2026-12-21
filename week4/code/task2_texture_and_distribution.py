@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Week4: 任务2 局部纹理对比 + 任务3 保留点空间分布
+# week4: 任务2 局部纹理对比 + 任务3 保留点空间分布
 # 只读已有 frames / npz / candidates，不重新提取 ORB，不改匹配结果。
 from __future__ import print_function
 import os, json, csv

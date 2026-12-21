@@ -1,21 +1,21 @@
-Week4 missing camera_info test log
+week4 missing camera_info test log
 time: 2026-12-21 11:17-11:18 CST (container clock showed 03:17-03:18 UTC)
 purpose: 验证 task1_read_extract.py 在被选中的帧缺少同 header.stamp 的 camera_info 时会明确报错并退出。
 
 where: Docker 容器 ros_noetic，source /opt/ros/noetic/setup.bash
 tested script: /tmp/week4_missing_calib_test/code/task1_read_extract.py
-  = 原样复制 /root/Week4/code/task1_read_extract.py，md5 均为 d45a3bdd53db96eed1752e05c410ea8d
+  = 原样复制 /root/week4/code/task1_read_extract.py，md5 均为 d45a3bdd53db96eed1752e05c410ea8d
   脚本按自身位置决定输出目录（ROOT = 脚本所在 code/ 的上一级），所以复制到 /tmp 后，输出只会写进 /tmp/week4_missing_calib_test/，不会碰正式结果。
 test bag: /tmp/week4_missing_calib_test/test_missing_A_camera_info.bag
   由原包复制生成：用 rosbag 逐条读原包并写出，只跳过与 A 帧（第 162 帧，stamp 1797413041316726882）同戳的那 1 条 camera_info。
   生成后话题计数：image0 1248，camera_info 1248。测试包 sha256 f364c2214a597ae2827063b560b1200ddb2c5e9d889d7c79d88c11f167abb6a1
-original bag: /root/Week4/data/project1_camera_loop.bag 只读，测试前后 sha256 均为
+original bag: /root/week4/data/project1_camera_loop.bag 只读，测试前后 sha256 均为
   800e211820b4312325470c9653a8589960d1f41782dc99062a236a093c36ea1f
 
 --- 对照：同一份脚本副本读原包（确认副本本身能正常跑完） ---
 $ cd /tmp/week4_missing_calib_test
-$ python3 code/task1_read_extract.py /root/Week4/data/project1_camera_loop.bag
-bag: /root/Week4/data/project1_camera_loop.bag
+$ python3 code/task1_read_extract.py /root/week4/data/project1_camera_loop.bag
+bag: /root/week4/data/project1_camera_loop.bag
 sha256: 800e211820b4312325470c9653a8589960d1f41782dc99062a236a093c36ea1f
 topics:
   /ascamera_hp60c_ln_1/rgb/camera_info  sensor_msgs/CameraInfo  1249
@@ -57,12 +57,12 @@ RuntimeError: frame 162 (stamp 1797413041316726882) has no camera_info with the 
 exit status: 1
 
 --- 正式结果核对（测试前后 md5 一致） ---
-/root/Week4/code/frames.json: OK
-/root/Week4/code/orb_features_abc.npz: OK
-/root/Week4/imgs/frame_0162_A_keypoints.png: OK
-/root/Week4/imgs/frame_0174_B_keypoints.png: OK
-/root/Week4/imgs/frame_0199_C_keypoints.png: OK
+/root/week4/code/frames.json: OK
+/root/week4/code/orb_features_abc.npz: OK
+/root/week4/imgs/frame_0162_A_keypoints.png: OK
+/root/week4/imgs/frame_0174_B_keypoints.png: OK
+/root/week4/imgs/frame_0199_C_keypoints.png: OK
 
 结论：A 帧缺少同戳 camera_info 时，脚本打印
   RuntimeError: frame 162 (stamp 1797413041316726882) has no camera_info with the same header.stamp
-并以退出码 1 结束，没有写出该帧结果。测试包约 1.1 GB，测完已从容器 /tmp 删除，不放进 Week4。
+并以退出码 1 结束，没有写出该帧结果。测试包约 1.1 GB，测完已从容器 /tmp 删除，不放进 week4。

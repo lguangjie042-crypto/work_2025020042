@@ -1,4 +1,4 @@
-Week4 adjustment log
+week4 adjustment log
 time: 2026-12-21 11:18-11:20 CST
 adjustment: ORB nfeatures 1000 -> 500 (temporary, comparison only)
 reason: nfeatures 决定每帧最多保留多少个响应最强的角点。把它减半，可以看提取到的点数变少以后，
@@ -6,7 +6,7 @@ reason: nfeatures 决定每帧最多保留多少个响应最强的角点。把�
 fixed: 原始分辨率，同一份 code/frames/frame_0162.png / frame_0174.png / frame_0199.png（BGR 转灰度），
        WTA_K=2，其余 ORB 参数默认；A/B/C = 162/174/199；匹配仍用 task23_match.py 的汉明距离、argmin 最近邻、双向一致性。
 script: code/adjustment_nfeatures.py
-command: cd /root/Week4 && python3 code/adjustment_nfeatures.py
+command: cd /root/week4 && python3 code/adjustment_nfeatures.py
 outputs: experiments/adjustment_nfeatures500/  (summary: adjustment_nfeatures_summary.json)
 official results untouched: code/orb_features_abc.npz 81c2d2d054c6d1348fc39cf9955c64ed,
   code/match_pairs_ab.csv 6c87023787b06bf4c6051fc1b6c230bb, code/match_pairs.csv e166e8541a0fc3678d0a0b1155385798

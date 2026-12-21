@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Week4 调整复测：临时把 ORB nfeatures 从 1000 改为 500，其余不变，比较提取与匹配结果。
+# week4 调整复测：临时把 ORB nfeatures 从 1000 改为 500，其余不变，比较提取与匹配结果。
 # 只写 experiment 输出目录，不改正式结果。匹配函数直接复用 code/task23_match.py。
 import os, sys, json, csv, hashlib, importlib.util
 import numpy as np, cv2

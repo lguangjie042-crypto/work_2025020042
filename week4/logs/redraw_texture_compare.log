@@ -1,4 +1,4 @@
 kept coords ((341, 353), (341, 349), (341, 353))
 rejected coords ((568, 315), (597, 253), (604, 260))
 title extents {'title_right': 829, 'width': 1101} {'title_right': 935, 'width': 1132}
-wrote /root/Week4/imgs/texture_compare_ab_kept_rejected.png 1132 x 786
+wrote /root/week4/imgs/texture_compare_ab_kept_rejected.png 1132 x 786
