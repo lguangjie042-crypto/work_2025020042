@@ -4,8 +4,8 @@
 
 - 文件名：`project1_camera_loop.bag`
 - SHA-256：`800e211820b4312325470c9653a8589960d1f41782dc99062a236a093c36ea1f`
-- 本地放置：`~/Week4/data/project1_camera_loop.bag`
-- 容器内对应路径：`/root/Week4/data/project1_camera_loop.bag`（宿主机与容器是两份副本，改完后用 `docker cp` 同步）
+- 本地放置：`~/week4/data/project1_camera_loop.bag`
+- 容器内对应路径：`/root/week4/data/project1_camera_loop.bag`（宿主机与容器是两份副本，改完后用 `docker cp` 同步）
 
 原包由教师统一分发，仓库只记录文件名、校验值与本地放置方法，不要把 bag 推进 Git。
 
@@ -16,7 +16,7 @@
 ```bash
 docker exec -it ros_noetic bash
 source /opt/ros/noetic/setup.bash
-cd /root/Week4
+cd /root/week4
 ```
 
 ## 脚本
@@ -46,7 +46,7 @@ python3 code/adjustment_nfeatures.py   # 调整复测，只写 experiments/adjus
 
 ```bash
 exit
-docker cp ros_noetic:/root/Week4/. ~/Week4/
+docker cp ros_noetic:/root/week4/. ~/week4/
 ```
 
 ## 主要结果文件

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import rosbag, collections
-bag = rosbag.Bag('/root/Week4/data/project1_camera_loop.bag')
+bag = rosbag.Bag('/root/week4/data/project1_camera_loop.bag')
 print(bag.get_type_and_topic_info())
 info = bag.get_type_and_topic_info()
 for t, ti in info.topics.items():
