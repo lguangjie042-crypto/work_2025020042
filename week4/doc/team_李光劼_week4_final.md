@@ -14,16 +14,16 @@ https://github.com/lguangjie042-crypto/work_2025020042.git
 3. 任务 3：把 B 换成 C 复测，比较相隔 12 帧与 37 帧的保留率、位移和空间分布；交付 `match_pairs_ab.csv` 与 `match_pairs.csv`；说明优先尝试哪一对。
 4. 报告里记录一处调整的理由和复测前后结果。
 
-环境和前几周一样。电脑是 Lenovo ThinkBook 14 G7+，宿主机 Ubuntu 22.04.5 LTS。ROS1 Noetic 跑在 Docker 容器 `ros_noetic` 里（`osrf/ros:noetic-desktop-full`），容器内是 Ubuntu 20.04、Python 3.8.10、OpenCV 4.2.0、NumPy 1.17.4。`~/Week4` 没有挂进容器，容器里对应的是另一份 `/root/Week4`，两边用 `docker cp` 同步。
+环境和前几周一样。电脑是 Lenovo ThinkBook 14 G7+，宿主机 Ubuntu 22.04.5 LTS。ROS1 Noetic 跑在 Docker 容器 `ros_noetic` 里（`osrf/ros:noetic-desktop-full`），容器内是 Ubuntu 20.04、Python 3.8.10、OpenCV 4.2.0、NumPy 1.17.4。`~/week4` 没有挂进容器，容器里对应的是另一份 `/root/week4`，两边用 `docker cp` 同步。
 
 提交文件夹仍按第一周分成三层：`code/`、`doc/`、`imgs/`。录包放在 `data/`，**不提交到 GitHub**。按本周任务书，报告终稿命名为 `team_李光劼_week4_final.md`，放在 `doc/`。
 
-看报告时用 VS Code 打开整个 `Week4` 文件夹，再打开 `doc` 里的 Markdown，按 Ctrl+Shift+V 预览。图片用相对路径 `../imgs/...`。
+看报告时用 VS Code 打开整个 `week4` 文件夹，再打开 `doc` 里的 Markdown，按 Ctrl+Shift+V 预览。图片用相对路径 `../imgs/...`。
 
 目录大致是：
 
 ```text
-Week4/
+week4/
 ├── code/
 │   ├── README.md
 │   ├── task1_read_extract.py
@@ -53,7 +53,7 @@ Week4/
 
 - 文件名：`project1_camera_loop.bag`
 - SHA-256：`800e211820b4312325470c9653a8589960d1f41782dc99062a236a093c36ea1f`
-- 路径：`~/Week4/data/project1_camera_loop.bag`
+- 路径：`~/week4/data/project1_camera_loop.bag`
 
 ## 2. 实现过程
 
@@ -62,7 +62,7 @@ Week4/
 ```bash
 docker exec -it ros_noetic bash
 source /opt/ros/noetic/setup.bash
-cd /root/Week4
+cd /root/week4
 ```
 
 ### 2.1 任务 1：读取观测并提取特征
@@ -264,7 +264,7 @@ A–C 筛选后连线，上为 `nfeatures=1000`，下为 `nfeatures=500`：
 
 解决方法：保留小圆点画法，因为它确实让点更容易看清，但只作为显示上的小改动说明。另外临时把 `nfeatures` 从 1000 改成 500 重新提取、重新匹配，把前后的关键点数、候选数、保留数、保留率和位移中位数写进 2.4 节，结果单独放在 `experiments/adjustment_nfeatures500/`，`logs/adjustment.log` 也改成这次复测的记录。
 
-**问题 3：宿主机 `~/Week4` 和容器 `/root/Week4` 不是同一份目录。**
+**问题 3：宿主机 `~/week4` 和容器 `/root/week4` 不是同一份目录。**
 
 现象：在容器里跑完脚本，宿主机文件夹里看不到新文件；在宿主机上看报告图片时，也可能还是旧的。
 

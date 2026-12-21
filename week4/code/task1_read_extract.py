@@ -7,7 +7,7 @@ import cv2
 import rosbag
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)                 # ~/Week4
+ROOT = os.path.dirname(HERE)                 # ~/week4
 BAG = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'data', 'project1_camera_loop.bag')
 IMG_TOPIC = '/ascamera_hp60c_ln_1/rgb/image0'
 INFO_TOPIC = '/ascamera_hp60c_ln_1/rgb/camera_info'
