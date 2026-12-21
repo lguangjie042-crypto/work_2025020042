@@ -1,4 +1,4 @@
-bag: /root/Week4/data/project1_camera_loop.bag
+bag: /root/week4/data/project1_camera_loop.bag
 sha256: 800e211820b4312325470c9653a8589960d1f41782dc99062a236a093c36ea1f
 topics:
   /ascamera_hp60c_ln_1/rgb/camera_info  sensor_msgs/CameraInfo  1249
@@ -14,7 +14,7 @@ B frame 174 stamp 1797413042288473581 seq 17645 640x480 bgr8 frame_id=color0 key
   example keypoint #492 pixel (u=342.72, v=311.04) descriptor[0:8]=[16, 97, 27, 100, 48, 202, 226, 72]
 C frame 199 stamp 1797413044307722123 seq 17670 640x480 bgr8 frame_id=color0 keypoints=954 desc=(954, 32) png_lossless=True
   example keypoint #477 pixel (u=332.64, v=213.12) descriptor[0:8]=[84, 238, 156, 55, 168, 40, 70, 190]
-wrote /root/Week4/code/orb_features_abc.npz and frames.json
+wrote /root/week4/code/orb_features_abc.npz and frames.json
 orb params: {'nfeatures': 1000, 'scaleFactor': 1.2000000476837158, 'nlevels': 8, 'edgeThreshold': 31, 'firstLevel': 0, 'WTA_K': 2, 'scoreType': 0, 'patchSize': 31, 'fastThreshold': 20}
 
 # post-check 2026-12-21 10:11:29 CST

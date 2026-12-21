@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Week4 任务2/3：自行实现汉明距离、最近邻、双向一致性筛选，比较 A-B 与 A-C。
+# week4 任务2/3：自行实现汉明距离、最近邻、双向一致性筛选，比较 A-B 与 A-C。
 import os, csv, json
 import numpy as np
 import cv2

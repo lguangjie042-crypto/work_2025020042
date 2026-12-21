@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Week4 任务1：读取 project1_camera_loop.bag 中的 image0 与 camera_info，
+# week4 任务1：读取 project1_camera_loop.bag 中的 image0 与 camera_info，
 # 按 header.stamp 精确配对，保存 A/B/C 三帧无损 PNG，提取 ORB 特征。
 import os, sys, json, hashlib, platform
 import numpy as np

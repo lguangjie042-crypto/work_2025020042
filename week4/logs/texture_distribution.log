@@ -4,9 +4,9 @@ KEPT: A#1 -> B#64 hamming=34; reverse -> A#1
 REJECTED: A#0 -> B#192 hamming=66; reverse -> A#42
   A(568.00,315.00) B(597.00,253.00) revA(604.00,260.00)
   independent hamming 66 csv 66 ok True
-wrote /root/Week4/imgs/texture_compare_ab_kept_rejected.png
+wrote /root/week4/imgs/texture_compare_ab_kept_rejected.png
 A-B quadrants TL TR BL BR [175, 46, 49, 256]
 A-B grid 3x4 [[50, 20, 0, 11], [92, 31, 89, 19], [27, 4, 125, 58]]
 A-C quadrants TL TR BL BR [121, 48, 31, 229]
 A-C grid 3x4 [[30, 14, 0, 11], [61, 27, 86, 29], [16, 4, 119, 32]]
-wrote /root/Week4/code/texture_distribution_report.json
+wrote /root/week4/code/texture_distribution_report.json
