@@ -1,0 +1,22 @@
+bag: /root/Week4/data/project1_camera_loop.bag
+sha256: 800e211820b4312325470c9653a8589960d1f41782dc99062a236a093c36ea1f
+topics:
+  /ascamera_hp60c_ln_1/rgb/camera_info  sensor_msgs/CameraInfo  1249
+  /ascamera_hp60c_ln_1/rgb/image0  sensor_msgs/Image  1248
+image0 count: 1248  camera_info count: 1249
+images without matching camera_info: []
+camera_info without matching image0 (stamp ns): [1797413128897752394]
+  extra camera_info stamp 1797413128897752394 is after the last image stamp 1797413128815114221
+pairing rule: match by header.stamp exactly; extra camera_info messages that match no image are ignored
+A frame 162 stamp 1797413041316726882 seq 17633 640x480 bgr8 frame_id=color0 keypoints=996 desc=(996, 32) png_lossless=True
+  example keypoint #498 pixel (u=565.92, v=383.04) descriptor[0:8]=[55, 123, 67, 174, 82, 135, 106, 120]
+B frame 174 stamp 1797413042288473581 seq 17645 640x480 bgr8 frame_id=color0 keypoints=984 desc=(984, 32) png_lossless=True
+  example keypoint #492 pixel (u=342.72, v=311.04) descriptor[0:8]=[16, 97, 27, 100, 48, 202, 226, 72]
+C frame 199 stamp 1797413044307722123 seq 17670 640x480 bgr8 frame_id=color0 keypoints=954 desc=(954, 32) png_lossless=True
+  example keypoint #477 pixel (u=332.64, v=213.12) descriptor[0:8]=[84, 238, 156, 55, 168, 40, 70, 190]
+wrote /root/Week4/code/orb_features_abc.npz and frames.json
+orb params: {'nfeatures': 1000, 'scaleFactor': 1.2000000476837158, 'nlevels': 8, 'edgeThreshold': 31, 'firstLevel': 0, 'WTA_K': 2, 'scoreType': 0, 'patchSize': 31, 'fastThreshold': 20}
+
+# post-check 2026-12-21 10:11:29 CST
+# keypoint images redrawn from same orb_features_abc.npz (A=996,B=984,C=954); bag not re-read.
+# frames.json keypoint_draw_style updated to small circles; before_rich images kept under imgs/.

@@ -1,0 +1,188 @@
+{
+  "texture_compare": {
+    "patch_size": 31,
+    "figure": "imgs/texture_compare_ab_kept_rejected.png",
+    "kept": {
+      "idx_a": 1,
+      "idx_b_forward": 64,
+      "idx_a_reverse": 1,
+      "hamming": 34,
+      "independent_hamming": 34,
+      "pixel_a": [
+        341.0,
+        353.0
+      ],
+      "pixel_b_forward": [
+        341.0,
+        349.0
+      ],
+      "pixel_a_reverse": [
+        341.0,
+        353.0
+      ],
+      "note": "reverse returns same A index; A patch and reverse patch are the same location"
+    },
+    "rejected": {
+      "idx_a": 0,
+      "idx_b_forward": 192,
+      "idx_a_reverse": 42,
+      "hamming": 66,
+      "independent_hamming": 66,
+      "pixel_a": [
+        568.0,
+        315.0
+      ],
+      "pixel_b_forward": [
+        597.0,
+        253.0
+      ],
+      "pixel_a_reverse": [
+        604.0,
+        260.0
+      ],
+      "note": "reverse returns different A index; three patches show different local textures"
+    }
+  },
+  "spatial_distribution": {
+    "A-B": {
+      "count": 526,
+      "u_min": 33.0,
+      "u_max": 607.0,
+      "v_min": 32.0,
+      "v_max": 393.1546630859375,
+      "u_mean": 290.9127713845257,
+      "v_mean": 262.3310848714734,
+      "u_std": 159.92295879976533,
+      "v_std": 96.27393854839508,
+      "u_median": 329.7312316894531,
+      "v_median": 292.0320129394531,
+      "quadrants_TL_TR_BL_BR": [
+        175,
+        46,
+        49,
+        256
+      ],
+      "grid_3x4_row0_to_row2": [
+        [
+          50,
+          20,
+          0,
+          11
+        ],
+        [
+          92,
+          31,
+          89,
+          19
+        ],
+        [
+          27,
+          4,
+          125,
+          58
+        ]
+      ],
+      "displacement_median_px": 7.532959699630737,
+      "displacement_p90_px": 23.789894104003906,
+      "frame_gap": 12,
+      "keep_ratio": 0.5281124497991968,
+      "figure": "imgs/kept_distribution_ab.png",
+      "density_figure": "imgs/kept_distribution_ab_density.png"
+    },
+    "A-C": {
+      "count": 429,
+      "u_min": 36.0,
+      "u_max": 604.0,
+      "v_min": 32.0,
+      "v_max": 393.1546630859375,
+      "u_mean": 308.21898387917827,
+      "v_mean": 265.400522405451,
+      "u_std": 151.2094793409764,
+      "v_std": 92.14990008274354,
+      "u_median": 332.4000244140625,
+      "v_median": 300.0,
+      "quadrants_TL_TR_BL_BR": [
+        121,
+        48,
+        31,
+        229
+      ],
+      "grid_3x4_row0_to_row2": [
+        [
+          30,
+          14,
+          0,
+          11
+        ],
+        [
+          61,
+          27,
+          86,
+          29
+        ],
+        [
+          16,
+          4,
+          119,
+          32
+        ]
+      ],
+      "displacement_median_px": 14.142135620117188,
+      "displacement_p90_px": 77.66470031738277,
+      "frame_gap": 37,
+      "keep_ratio": 0.4307228915662651,
+      "figure": "imgs/kept_distribution_ac.png",
+      "density_figure": "imgs/kept_distribution_ac_density.png"
+    }
+  },
+  "descriptor_example_A1": {
+    "frame": "A",
+    "idx": 1,
+    "u": 341.0,
+    "v": 353.0,
+    "descriptor_uint8_32": [
+      244,
+      245,
+      253,
+      228,
+      172,
+      78,
+      87,
+      156,
+      18,
+      242,
+      164,
+      40,
+      83,
+      119,
+      73,
+      51,
+      81,
+      212,
+      125,
+      122,
+      104,
+      71,
+      251,
+      8,
+      251,
+      139,
+      229,
+      61,
+      160,
+      250,
+      86,
+      122
+    ],
+    "descriptor_hex": "f4f5fde4ac4e579c12f2a4285377493351d47d7a6847fb08fb8be53da0fa567a"
+  },
+  "pair_preference": {
+    "prefer_first": "A-B",
+    "reason_fields": {
+      "A-B_keep_ratio": 0.5281124497991968,
+      "A-C_keep_ratio": 0.4307228915662651,
+      "A-B_disp_median": 7.532959938049316,
+      "A-C_disp_median": 14.142135620117188
+    }
+  }
+}
