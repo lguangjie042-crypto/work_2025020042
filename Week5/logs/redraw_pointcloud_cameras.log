@@ -1,0 +1,5 @@
+points before filtering (finite pose inliers): 231  kept: 122
+camera2 center -R^T t: [-0.005245, 0.237692, 0.971326]
+main lim X [-20.698  31.324] Z [-1.239 50.784] -Y [-28.355  23.668]
+zoom lim [[-3.003, 2.997], [-2.514, 3.486], [-3.119, 2.881]]
+wrote /root/Week5/results/task3/selected_map/pointcloud_before_after_a_c.png

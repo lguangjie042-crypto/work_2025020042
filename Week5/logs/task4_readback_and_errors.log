@@ -1,0 +1,25 @@
+=== normal map, separate process ===
+ACCEPTED /root/Week5/map
+  points 122 observations 244 duplicate ids 0 out-of-range 0 missing observations 0
+  trace point_id 0 xyz (camera A frame, relative scale) [-1.998018, -0.086116, 5.412895]
+  frame 162 stamp_ns 1797413041316726882 feature_index 47 stored pixel (115.0000, 231.0000) descriptor bytes[0:32]=[172, 173, 27, 172, 220, 237, 175, 234, 30, 162, 120, 10, 149, 243, 113, 0, 123, 105, 19, 107, 97, 58, 24, 126, 125, 133, 175, 44, 84, 123, 83, 160]
+    projected undistorted pixel (115.1768, 230.7537), distance to stored pixel 0.3032 px, depth 5.412895
+  frame 199 stamp_ns 1797413044307722123 feature_index 296 stored pixel (70.8000, 198.0000) descriptor bytes[0:32]=[4, 105, 153, 170, 236, 201, 175, 200, 142, 16, 88, 2, 149, 195, 121, 8, 154, 75, 2, 91, 66, 34, 26, 49, 237, 133, 47, 108, 20, 59, 129, 160]
+    projected undistorted pixel (70.5843, 198.2998), distance to stored pixel 0.3693 px, depth 4.444656
+  descriptor of frame 162 equals features row 47: True
+  descriptor of frame 199 equals features row 296: True
+exit code 0
+=== copy 1: point 0 frame 199 feature_index 296 -> 954 (descriptor rows 954) ===
+REJECTED /root/Week5/results/task4/copy_feature_index_out_of_range
+   {"point_id": 0, "field": "observations.feature_index[frame 199]", "error": "feature_index_out_of_range", "value": 954, "descriptor_rows": 954}
+  get_point raised MapError: point_id=0 field=observations.feature_index[frame 199] error=feature_index_out_of_range
+exit code 2
+=== copy 2: removed observation of point 1 on frame 162: {'point_id': 1, 'frame_index': 162, 'feature_index': 48, 'uv': [128.0, 227.0]} ===
+REJECTED /root/Week5/results/task4/copy_missing_observation
+   {"point_id": 1, "field": "observations[frame 162]", "error": "missing_observation"}
+  get_point raised MapError: point_id=1 field=observations[frame 162] error=missing_observation
+exit code 2
+=== normal map again ===
+ACCEPTED /root/Week5/map
+  points 122 observations 244 duplicate ids 0 out-of-range 0 missing observations 0
+exit code 0

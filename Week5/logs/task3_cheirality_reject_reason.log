@@ -1,0 +1,8 @@
+a_d cheirality rejected 151 depth1<0 112 depth2<0 112 both positive 39
+  both-positive rejected: max depth min/median/max [  50.55  114.85 1410.2 ] parallax max 0.2988
+  negative-depth rejected: 112
+  pose inliers max depth 46.86, min parallax 0.0613
+a_c cheirality rejected 48 depth1<0 13 depth2<0 14 both positive 34
+  both-positive rejected: max depth min/median/max [ 50.12 133.21 726.59] parallax max 0.0590
+  negative-depth rejected: 14
+  pose inliers max depth 49.55, min parallax 0.0599

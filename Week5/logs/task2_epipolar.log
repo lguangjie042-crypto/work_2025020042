@@ -1,0 +1,12 @@
+region_0_0_pose_inlier row 213 (csv line 215) idx_a 437 idx_b 555 A(106.6,128.2) C(58.8,70.8) line=(5.267e-04, -4.535e-04, 1.581e-03) dist=0.5662 px E_inlier=1 pose_inlier=1
+region_2_0_pose_inlier row 219 (csv line 221) idx_a 449 idx_b 423 A(548.6,155.5) C(557.3,148.3) line=(4.688e-04, 4.697e-04, -3.309e-01) dist=0.0614 px E_inlier=1 pose_inlier=1
+region_0_1_pose_inlier row 99 (csv line 101) idx_a 181 idx_b 360 A(107.0,239.0) C(58.8,207.6) line=(2.952e-04, -4.527e-04, 7.642e-02) dist=0.3787 px E_inlier=1 pose_inlier=1
+region_1_1_pose_inlier row 362 (csv line 364) idx_a 808 idx_b 814 A(316.0,246.3) C(316.0,241.4) line=(2.795e-04, -1.620e-05, -8.456e-02) dist=0.5327 px E_inlier=1 pose_inlier=1
+region_2_1_pose_inlier row 89 (csv line 91) idx_a 162 idx_b 54 A(557.0,168.0) C(567.0,161.0) line=(4.427e-04, 4.871e-04, -3.290e-01) dist=0.6115 px E_inlier=1 pose_inlier=1
+region_0_2_pose_inlier row 328 (csv line 330) idx_a 725 idx_b 860 A(151.4,385.7) C(121.9,388.2) line=(-1.129e-05, -3.602e-04, 1.407e-01) dist=1.3613 px E_inlier=1 pose_inlier=1
+region_1_2_pose_inlier row 124 (csv line 126) idx_a 231 idx_b 258 A(332.4,362.4) C(333.6,361.2) line=(3.706e-05, 1.791e-05, -1.884e-02) dist=0.2906 px E_inlier=1 pose_inlier=1
+region_2_2_pose_inlier row 378 (csv line 380) idx_a 851 idx_b 863 A(525.0,393.2) C(544.9,395.6) line=(-2.750e-05, 4.202e-04, -1.509e-01) dist=0.7608 px E_inlier=1 pose_inlier=1
+largest_deviation row 105 (csv line 107) idx_a 196 idx_b 867 A(36.0,184.0) C(540.5,104.5) line=(4.102e-04, -6.009e-04, 9.549e-02) dist=349.6084 px E_inlier=0 pose_inlier=0
+essential_inlier_but_cheirality_rejected row 285 (csv line 287) idx_a 598 idx_b 575 A(333.5,350.8) C(335.2,350.8) line=(6.132e-05, 2.023e-05, -2.760e-02) dist=0.7876 px E_inlier=1 pose_inlier=0
+F recomputed vs saved max diff 0.000e+00; invalid lines: 0
+wrote /root/Week5/imgs/task2_epipolar_A_C.png

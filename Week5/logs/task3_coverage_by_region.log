@@ -1,0 +1,6 @@
+parallax_before a_b kept 393 left 160 center 168 right 63 depth left med 9.06 depth center med 8.37 depth right med 6.76
+parallax_before a_d kept 139 left 114 center 0 right 25 depth left med 9.36 depth center med -1.00 depth right med 17.25
+parallax_before a_c kept 122 left 63 center 8 right 49 depth left med 5.66 depth center med 15.35 depth right med 10.96
+parallax_after a_b kept 393 left 160 center 168 right 63 depth left med 9.06 depth center med 8.37 depth right med 6.76
+parallax_after a_d kept 104 left 104 center 0 right 0 depth left med 9.25 depth center med -1.00 depth right med -1.00
+parallax_after a_c kept 73 left 63 center 0 right 10 depth left med 5.66 depth center med -1.00 depth right med 10.09

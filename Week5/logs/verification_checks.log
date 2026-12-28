@@ -1,0 +1,10 @@
+map descriptors equal week4 A/C: True True
+a_b X identical before/after: True R identical: True t identical: True kept before 393 kept after 393 after subset of before: True
+a_d X identical before/after: True R identical: True t identical: True kept before 139 kept after 104 after subset of before: True
+a_c X identical before/after: True R identical: True t identical: True kept before 122 kept after 73 after subset of before: True
+row 285 csv_line 287 idx_a 598 idx_b 575 E 1 pose 0 dist2 0.7876 depth1 50.120978 depth2 49.143772 parallax 0.0590 status recoverpose_cheirality_rejected A px 333.5040 350.7840 C px 335.2320 350.7840
+row 105 csv_line 107 idx_a 196 idx_b 867 E 0 pose 0 dist2 349.6084 depth1 0.574911 depth2 -0.396037 parallax 130.1566 status essential_ransac_outlier A px 36.0000 184.0000 C px 540.4633 104.5095
+parallax rejected example row 0 parallax 0.0725 depth1 42.611421 depth2 41.634332 err 0.6737 0.6896 A 341.0000 353.0000
+a_b pose inliers min |W| 4.3770e-02
+a_d pose inliers min |W| 2.1068e-02
+a_c pose inliers min |W| 1.9824e-02

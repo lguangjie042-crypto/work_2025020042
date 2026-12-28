@@ -1,0 +1,33 @@
+OpenCV 4.2.0 numpy 1.17.4 python 3.8.10
+D frame index: 186
+[A-B] table=inputs/week4/match_pairs_ab.csv rows=526 image_b=['code/frames/frame_0174.png'] -> idx_b 对应帧 174; idx_a [1, 995]/996 idx_b [1, 983]/984; pixel diff 0.00005/0.00005; problems=[]
+   frame 162(A): stamp 1797413041316726882 camera_info stamp 1797413041316726882 equal=True frame_id color0/color0 size [640, 480] fx=573.6620 fy=573.2323 cx=326.9280 cy=239.8735 model=plumb_bob D=[0.0, 0.0, 0.0, 0.0, 0.0] sha_equal=True
+   frame 174(B): stamp 1797413042288473581 camera_info stamp 1797413042288473581 equal=True frame_id color0/color0 size [640, 480] fx=573.6620 fy=573.2323 cx=326.9280 cy=239.8735 model=plumb_bob D=[0.0, 0.0, 0.0, 0.0, 0.0] sha_equal=True
+[A-B] undistort max shift 0.000000 px; E ransac inliers 393/526; recoverPose inliers 393 (removed by cheirality 0)
+   E= [[-0.001922 -0.00154  -0.016429]  [ 0.081706  0.003909  0.702164]  [-0.004567 -0.707076  0.004502]]
+   E singular values [0.707107, 0.707107, 0.0]
+   R= [[ 0.993088 -0.030542 -0.113327]  [ 0.02971   0.999518 -0.009022]  [ 0.113548  0.005592  0.993517]]
+   t= [0.999724, 0.023405, -0.002048]  |t|=1.000000  max|R^T R - I|=9.051e-16  det(R)=1.000000000
+   second camera center in first camera frame (-R^T t)= [-0.993277, 0.007151, 0.115541]
+   epipolar dist img2: median all 0.7778 px, median pose-inliers 0.5604 px, max pose-inliers 1.4170 px
+[A-D] table=code/match_pairs_ad.csv rows=479 image_b=['code/frames/frame_0186.png'] -> idx_b 对应帧 186; idx_a [2, 995]/996 idx_b [1, 970]/972; pixel diff 0.00005/0.00005; problems=[]
+   frame 162(A): stamp 1797413041316726882 camera_info stamp 1797413041316726882 equal=True frame_id color0/color0 size [640, 480] fx=573.6620 fy=573.2323 cx=326.9280 cy=239.8735 model=plumb_bob D=[0.0, 0.0, 0.0, 0.0, 0.0] sha_equal=True
+   frame 186(D): stamp 1797413043260628194 camera_info stamp 1797413043260628194 equal=True frame_id color0/color0 size [640, 480] fx=573.6620 fy=573.2323 cx=326.9280 cy=239.8735 model=plumb_bob D=[0.0, 0.0, 0.0, 0.0, 0.0] sha_equal=True
+[A-D] undistort max shift 0.000000 px; E ransac inliers 343/479; recoverPose inliers 192 (removed by cheirality 151)
+   E= [[-3.734029e-03 -6.890275e-01  1.588302e-01]  [ 6.899178e-01 -3.220819e-03  2.559077e-03]  [-1.549072e-01  4.039148e-04 -5.009921e-04]]
+   E singular values [0.707107, 0.707107, 0.0]
+   R= [[ 0.999984 -0.004671  0.003246]  [ 0.004689  0.999973 -0.005689]  [-0.003219  0.005705  0.999979]]
+   t= [0.000452, -0.219073, -0.975708]  |t|=1.000000  max|R^T R - I|=2.220e-16  det(R)=1.000000000
+   second camera center in first camera frame (-R^T t)= [-0.002566, 0.224635, 0.97444]
+   epipolar dist img2: median all 0.8923 px, median pose-inliers 0.6601 px, max pose-inliers 1.4768 px
+[A-C] table=inputs/week4/match_pairs.csv rows=429 image_b=['code/frames/frame_0199.png'] -> idx_b 对应帧 199; idx_a [1, 995]/996 idx_b [4, 953]/954; pixel diff 0.00005/0.00005; problems=[]
+   frame 162(A): stamp 1797413041316726882 camera_info stamp 1797413041316726882 equal=True frame_id color0/color0 size [640, 480] fx=573.6620 fy=573.2323 cx=326.9280 cy=239.8735 model=plumb_bob D=[0.0, 0.0, 0.0, 0.0, 0.0] sha_equal=True
+   frame 199(C): stamp 1797413044307722123 camera_info stamp 1797413044307722123 equal=True frame_id color0/color0 size [640, 480] fx=573.6620 fy=573.2323 cx=326.9280 cy=239.8735 model=plumb_bob D=[0.0, 0.0, 0.0, 0.0, 0.0] sha_equal=True
+[A-C] undistort max shift 0.000000 px; E ransac inliers 279/429; recoverPose inliers 231 (removed by cheirality 48)
+   E= [[-5.407965e-04 -6.868361e-01  1.680719e-01]  [ 6.867439e-01 -2.956285e-04  3.780595e-03]  [-1.684305e-01 -2.700946e-03 -2.485392e-04]]
+   E singular values [0.707107, 0.707107, 0.0]
+   R= [[ 9.999988e-01 -4.283766e-04  1.467059e-03]  [ 4.276135e-04  9.999998e-01  5.204167e-04]  [-1.467281e-03 -5.197888e-04  9.999988e-01]]
+   t= [0.003922, -0.238195, -0.971209]  |t|=1.000000  max|R^T R - I|=4.441e-16  det(R)=1.000000000
+   second camera center in first camera frame (-R^T t)= [-0.005245, 0.237692, 0.971326]
+   epipolar dist img2: median all 1.0050 px, median pose-inliers 0.6574 px, max pose-inliers 1.5836 px
+wrote results/task2/calibration_check.json and pose_summary.json
