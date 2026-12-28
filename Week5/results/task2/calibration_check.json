@@ -1,0 +1,371 @@
+{
+  "A-B": {
+    "table": "inputs/week4/match_pairs_ab.csv",
+    "rows": 526,
+    "columns": [
+      "image_a",
+      "image_b",
+      "idx_a",
+      "idx_b",
+      "u_a",
+      "v_a",
+      "u_b",
+      "v_b",
+      "hamming"
+    ],
+    "image_a_paths_in_table": [
+      "code/frames/frame_0162.png"
+    ],
+    "image_b_paths_in_table": [
+      "code/frames/frame_0174.png"
+    ],
+    "frame_index_from_image_a": [
+      162
+    ],
+    "frame_index_from_image_b": [
+      174
+    ],
+    "idx_b_corresponds_to_frame": 174,
+    "resolved_paths": {
+      "code/frames/frame_0162.png": "inputs/week4/frames/frame_0162.png",
+      "code/frames/frame_0174.png": "inputs/week4/frames/frame_0174.png"
+    },
+    "frame_162": {
+      "label": "A",
+      "frame_index": 162,
+      "stamp_ns": 1797413041316726882,
+      "camera_info_stamp_ns": 1797413041316726882,
+      "stamp_equal": true,
+      "frame_id": "color0",
+      "camera_info_frame_id": "color0",
+      "frame_id_equal": true,
+      "manifest_size": [
+        640,
+        480
+      ],
+      "image_size": [
+        640,
+        480
+      ],
+      "image_sha256_now": "a00b1c9cc927b42c4ac7df671f97a2ef2d07de70857529689b1ba1d2c05c52d2",
+      "image_sha256_manifest": "a00b1c9cc927b42c4ac7df671f97a2ef2d07de70857529689b1ba1d2c05c52d2",
+      "fx": 573.6620483398438,
+      "fy": 573.2322998046875,
+      "cx": 326.9280090332031,
+      "cy": 239.8734588623047,
+      "distortion_model": "plumb_bob",
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": "inputs/week4/frames.json",
+      "sha_equal": true,
+      "size_equal": true
+    },
+    "frame_174": {
+      "label": "B",
+      "frame_index": 174,
+      "stamp_ns": 1797413042288473581,
+      "camera_info_stamp_ns": 1797413042288473581,
+      "stamp_equal": true,
+      "frame_id": "color0",
+      "camera_info_frame_id": "color0",
+      "frame_id_equal": true,
+      "manifest_size": [
+        640,
+        480
+      ],
+      "image_size": [
+        640,
+        480
+      ],
+      "image_sha256_now": "f7200f376481631c312b63312efdae47aae13c7008206a2bff39e8ee2a75e817",
+      "image_sha256_manifest": "f7200f376481631c312b63312efdae47aae13c7008206a2bff39e8ee2a75e817",
+      "fx": 573.6620483398438,
+      "fy": 573.2322998046875,
+      "cx": 326.9280090332031,
+      "cy": 239.8734588623047,
+      "distortion_model": "plumb_bob",
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": "inputs/week4/frames.json",
+      "sha_equal": true,
+      "size_equal": true
+    },
+    "K_equal_between_ends": true,
+    "D_equal_between_ends": true,
+    "model_equal_between_ends": true,
+    "size_equal_between_ends": true,
+    "idx_a_range": [
+      1,
+      995
+    ],
+    "idx_a_feature_rows": 996,
+    "idx_b_range": [
+      1,
+      983
+    ],
+    "idx_b_feature_rows": 984,
+    "idx_a_unique": true,
+    "idx_b_unique": true,
+    "max_pixel_diff_table_vs_feature_lookup_a": 4.995117188855147e-05,
+    "max_pixel_diff_table_vs_feature_lookup_b": 4.995117188855147e-05,
+    "hamming_column_matches_descriptors": true,
+    "problems": [],
+    "usable": true
+  },
+  "A-D": {
+    "table": "code/match_pairs_ad.csv",
+    "rows": 479,
+    "columns": [
+      "image_a",
+      "image_b",
+      "idx_a",
+      "idx_b",
+      "u_a",
+      "v_a",
+      "u_b",
+      "v_b",
+      "hamming"
+    ],
+    "image_a_paths_in_table": [
+      "inputs/week4/frames/frame_0162.png"
+    ],
+    "image_b_paths_in_table": [
+      "code/frames/frame_0186.png"
+    ],
+    "frame_index_from_image_a": [
+      162
+    ],
+    "frame_index_from_image_b": [
+      186
+    ],
+    "idx_b_corresponds_to_frame": 186,
+    "resolved_paths": {
+      "inputs/week4/frames/frame_0162.png": "inputs/week4/frames/frame_0162.png",
+      "code/frames/frame_0186.png": "code/frames/frame_0186.png"
+    },
+    "frame_162": {
+      "label": "A",
+      "frame_index": 162,
+      "stamp_ns": 1797413041316726882,
+      "camera_info_stamp_ns": 1797413041316726882,
+      "stamp_equal": true,
+      "frame_id": "color0",
+      "camera_info_frame_id": "color0",
+      "frame_id_equal": true,
+      "manifest_size": [
+        640,
+        480
+      ],
+      "image_size": [
+        640,
+        480
+      ],
+      "image_sha256_now": "a00b1c9cc927b42c4ac7df671f97a2ef2d07de70857529689b1ba1d2c05c52d2",
+      "image_sha256_manifest": "a00b1c9cc927b42c4ac7df671f97a2ef2d07de70857529689b1ba1d2c05c52d2",
+      "fx": 573.6620483398438,
+      "fy": 573.2322998046875,
+      "cx": 326.9280090332031,
+      "cy": 239.8734588623047,
+      "distortion_model": "plumb_bob",
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": "inputs/week4/frames.json",
+      "sha_equal": true,
+      "size_equal": true
+    },
+    "frame_186": {
+      "label": "D",
+      "frame_index": 186,
+      "stamp_ns": 1797413043260628194,
+      "camera_info_stamp_ns": 1797413043260628194,
+      "stamp_equal": true,
+      "frame_id": "color0",
+      "camera_info_frame_id": "color0",
+      "frame_id_equal": true,
+      "manifest_size": [
+        640,
+        480
+      ],
+      "image_size": [
+        640,
+        480
+      ],
+      "image_sha256_now": "7dad1e501bb08abe46739a8e783b6870c3cc1668b87658f063ae0ce547ae7c2f",
+      "image_sha256_manifest": "7dad1e501bb08abe46739a8e783b6870c3cc1668b87658f063ae0ce547ae7c2f",
+      "fx": 573.6620483398438,
+      "fy": 573.2322998046875,
+      "cx": 326.9280090332031,
+      "cy": 239.8734588623047,
+      "distortion_model": "plumb_bob",
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": "code/supplement_manifest_d.json",
+      "sha_equal": true,
+      "size_equal": true
+    },
+    "K_equal_between_ends": true,
+    "D_equal_between_ends": true,
+    "model_equal_between_ends": true,
+    "size_equal_between_ends": true,
+    "idx_a_range": [
+      2,
+      995
+    ],
+    "idx_a_feature_rows": 996,
+    "idx_b_range": [
+      1,
+      970
+    ],
+    "idx_b_feature_rows": 972,
+    "idx_a_unique": true,
+    "idx_b_unique": true,
+    "max_pixel_diff_table_vs_feature_lookup_a": 4.995117188855147e-05,
+    "max_pixel_diff_table_vs_feature_lookup_b": 4.995117188855147e-05,
+    "hamming_column_matches_descriptors": true,
+    "problems": [],
+    "usable": true
+  },
+  "A-C": {
+    "table": "inputs/week4/match_pairs.csv",
+    "rows": 429,
+    "columns": [
+      "image_a",
+      "image_b",
+      "idx_a",
+      "idx_b",
+      "u_a",
+      "v_a",
+      "u_b",
+      "v_b",
+      "hamming"
+    ],
+    "image_a_paths_in_table": [
+      "code/frames/frame_0162.png"
+    ],
+    "image_b_paths_in_table": [
+      "code/frames/frame_0199.png"
+    ],
+    "frame_index_from_image_a": [
+      162
+    ],
+    "frame_index_from_image_b": [
+      199
+    ],
+    "idx_b_corresponds_to_frame": 199,
+    "resolved_paths": {
+      "code/frames/frame_0162.png": "inputs/week4/frames/frame_0162.png",
+      "code/frames/frame_0199.png": "inputs/week4/frames/frame_0199.png"
+    },
+    "frame_162": {
+      "label": "A",
+      "frame_index": 162,
+      "stamp_ns": 1797413041316726882,
+      "camera_info_stamp_ns": 1797413041316726882,
+      "stamp_equal": true,
+      "frame_id": "color0",
+      "camera_info_frame_id": "color0",
+      "frame_id_equal": true,
+      "manifest_size": [
+        640,
+        480
+      ],
+      "image_size": [
+        640,
+        480
+      ],
+      "image_sha256_now": "a00b1c9cc927b42c4ac7df671f97a2ef2d07de70857529689b1ba1d2c05c52d2",
+      "image_sha256_manifest": "a00b1c9cc927b42c4ac7df671f97a2ef2d07de70857529689b1ba1d2c05c52d2",
+      "fx": 573.6620483398438,
+      "fy": 573.2322998046875,
+      "cx": 326.9280090332031,
+      "cy": 239.8734588623047,
+      "distortion_model": "plumb_bob",
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": "inputs/week4/frames.json",
+      "sha_equal": true,
+      "size_equal": true
+    },
+    "frame_199": {
+      "label": "C",
+      "frame_index": 199,
+      "stamp_ns": 1797413044307722123,
+      "camera_info_stamp_ns": 1797413044307722123,
+      "stamp_equal": true,
+      "frame_id": "color0",
+      "camera_info_frame_id": "color0",
+      "frame_id_equal": true,
+      "manifest_size": [
+        640,
+        480
+      ],
+      "image_size": [
+        640,
+        480
+      ],
+      "image_sha256_now": "28e73ee6be326123454cfddc8908fd43e386f9cb22a4385ec3051b23c1b38d8e",
+      "image_sha256_manifest": "28e73ee6be326123454cfddc8908fd43e386f9cb22a4385ec3051b23c1b38d8e",
+      "fx": 573.6620483398438,
+      "fy": 573.2322998046875,
+      "cx": 326.9280090332031,
+      "cy": 239.8734588623047,
+      "distortion_model": "plumb_bob",
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": "inputs/week4/frames.json",
+      "sha_equal": true,
+      "size_equal": true
+    },
+    "K_equal_between_ends": true,
+    "D_equal_between_ends": true,
+    "model_equal_between_ends": true,
+    "size_equal_between_ends": true,
+    "idx_a_range": [
+      1,
+      995
+    ],
+    "idx_a_feature_rows": 996,
+    "idx_b_range": [
+      4,
+      953
+    ],
+    "idx_b_feature_rows": 954,
+    "idx_a_unique": true,
+    "idx_b_unique": true,
+    "max_pixel_diff_table_vs_feature_lookup_a": 4.995117188855147e-05,
+    "max_pixel_diff_table_vs_feature_lookup_b": 4.995117188855147e-05,
+    "hamming_column_matches_descriptors": true,
+    "problems": [],
+    "usable": true
+  }
+}

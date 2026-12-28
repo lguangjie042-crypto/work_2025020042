@@ -1,0 +1,10 @@
+bag: /root/Week5/data/project1_camera_loop.bag
+sha256: 800e211820b4312325470c9653a8589960d1f41782dc99062a236a093c36ea1f same_as_week4_frames_json: True
+image0 count: 1248
+A re-extraction identical to week4 npz: True count 996 996
+orb params equal week4: True
+A-D frame 186: candidates=996 kept=479 rejected=517 disp_median=10.5733
+A-B: frames 162-174 features 996/984 mutual=526 disp_median=7.5330 grid_on_A=22/48 pixels_ok=True
+A-D: frames 162-186 features 996/972 mutual=479 disp_median=10.5733 grid_on_A=25/48 pixels_ok=True
+A-C: frames 162-199 features 996/954 mutual=429 disp_median=14.1421 grid_on_A=24/48 pixels_ok=True
+wrote results/task1/candidates_table.csv

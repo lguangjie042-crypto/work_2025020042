@@ -1,0 +1,47 @@
+[
+  {
+    "pair": "A-B",
+    "frame_a": 162,
+    "frame_2": 174,
+    "features_a": 996,
+    "features_2": 984,
+    "mutual_matches": 526,
+    "displacement_median_px": 7.533,
+    "grid_cells_on_A": 22,
+    "grid": "8x6",
+    "table": "inputs/week4/match_pairs_ab.csv",
+    "table_pixels_match_features": true,
+    "valid_3d_points": "",
+    "final_choice": ""
+  },
+  {
+    "pair": "A-D",
+    "frame_a": 162,
+    "frame_2": 186,
+    "features_a": 996,
+    "features_2": 972,
+    "mutual_matches": 479,
+    "displacement_median_px": 10.5733,
+    "grid_cells_on_A": 25,
+    "grid": "8x6",
+    "table": "code/match_pairs_ad.csv",
+    "table_pixels_match_features": true,
+    "valid_3d_points": "",
+    "final_choice": ""
+  },
+  {
+    "pair": "A-C",
+    "frame_a": 162,
+    "frame_2": 199,
+    "features_a": 996,
+    "features_2": 954,
+    "mutual_matches": 429,
+    "displacement_median_px": 14.1421,
+    "grid_cells_on_A": 24,
+    "grid": "8x6",
+    "table": "inputs/week4/match_pairs.csv",
+    "table_pixels_match_features": true,
+    "valid_3d_points": "",
+    "final_choice": ""
+  }
+]

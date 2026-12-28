@@ -1,0 +1,21 @@
+== a_b recoverPose R diag [0.9931 0.9995 0.9935] t [ 0.9997  0.0234 -0.002 ]
+  R1 sign +1: front 521/526  C2 [-0.993  0.007  0.116]  rot_deg 6.75
+  R1 sign -1: front 5/526  C2 [ 0.993 -0.007 -0.116]  rot_deg 6.75
+  R2 sign +1: front 0/526  C2 [-0.993  0.007  0.116]  rot_deg 179.74
+  R2 sign -1: front 0/526  C2 [ 0.993 -0.007 -0.116]  rot_deg 179.74
+  median du 0.00 dv -3.60
+  homography inliers 368 / 526
+== a_d recoverPose R diag [1. 1. 1.] t [ 5.000e-04 -2.191e-01 -9.757e-01]
+  R1 sign +1: front 5/479  C2 [ 0.003 -0.225 -0.974]  rot_deg 179.70
+  R1 sign -1: front 2/479  C2 [-0.003  0.225  0.974]  rot_deg 179.70
+  R2 sign +1: front 149/479  C2 [ 0.003 -0.225 -0.974]  rot_deg 0.46
+  R2 sign -1: front 314/479  C2 [-0.003  0.225  0.974]  rot_deg 0.46
+  median du 1.00 dv -3.46
+  homography inliers 270 / 479
+== a_c recoverPose R diag [1. 1. 1.] t [ 0.0039 -0.2382 -0.9712]
+  R1 sign +1: front 6/429  C2 [ 0.005 -0.238 -0.971]  rot_deg 179.96
+  R1 sign -1: front 5/429  C2 [-0.005  0.238  0.971]  rot_deg 179.96
+  R2 sign +1: front 46/429  C2 [ 0.005 -0.238 -0.971]  rot_deg 0.09
+  R2 sign -1: front 368/429  C2 [-0.005  0.238  0.971]  rot_deg 0.09
+  median du 1.20 dv -2.07
+  homography inliers 202 / 429

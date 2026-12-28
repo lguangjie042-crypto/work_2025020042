@@ -1,0 +1,4 @@
+pair,frame_2,matches,essential_inliers,pose_inliers,homogeneous_denominator_ok,finite,positive_depth_both,parallax_ge_1deg_and_reproj_ok,parallax_ge_2deg_and_reproj_ok,retention_2deg_over_1deg,parallax_median_pose_inliers_deg,reproj1_median_px,reproj2_median_px,grid_kept_1deg,grid_kept_2deg,rejected_essential,rejected_cheirality,rejected_parallax_1deg,rejected_parallax_2deg
+A-B,174,526,393,393,393,393,393,393,393,1.0,6.6822,0.2728,0.2801,19,19,133,0,0,0
+A-D,186,479,343,192,192,192,192,139,104,0.7482,2.1794,0.3115,0.3302,10,8,136,151,53,88
+A-C,199,429,279,231,231,231,231,122,73,0.5984,1.1983,0.3032,0.3287,13,7,150,48,109,158

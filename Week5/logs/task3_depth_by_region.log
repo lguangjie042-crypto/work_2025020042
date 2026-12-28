@@ -1,0 +1,15 @@
+== a_b pose inliers 393
+  left u<200       n=160 depth median 9.06 p10 8.49 p90 9.57
+  center 260-400   n=168 depth median 8.37 p10 8.16 p90 8.62
+  right u>460      n= 63 depth median 6.76 p10 6.42 p90 7.42
+  depth all pose-inliers p10/median/p90 [7.15 8.47 9.36]  X range [-4.61 -3.16  6.19] [ 9.48  4.53 20.27]
+== a_d pose inliers 192
+  left u<200       n=114 depth median 9.36 p10 8.30 p90 11.70
+  center 260-400   n= 22 depth median 31.12 p10 15.39 p90 42.28
+  right u>460      n= 54 depth median 18.37 p10 16.36 p90 23.81
+  depth all pose-inliers p10/median/p90 [ 8.48 11.24 25.1 ]  X range [-3.87 -4.57  2.74] [ 7.79  8.2  46.86]
+== a_c pose inliers 231
+  left u<200       n= 63 depth median 5.66 p10 5.26 p90 6.89
+  center 260-400   n=107 depth median 26.06 p10 14.82 p90 41.04
+  right u>460      n= 59 depth median 11.24 p10 9.94 p90 28.30
+  depth all pose-inliers p10/median/p90 [ 5.52 12.62 35.07]  X range [-3.83 -4.61  5.03] [14.46  9.3  49.55]

@@ -1,0 +1,4 @@
+pair,frame_a,frame_2,features_a,features_2,mutual_matches,displacement_median_px,grid_cells_on_A,grid,table,table_pixels_match_features,valid_3d_points,final_choice,valid_3d_points_parallax_2deg
+A-B,162,174,996,984,526,7.533,22,8x6,inputs/week4/match_pairs_ab.csv,True,393,not selected,393
+A-D,162,186,996,972,479,10.5733,25,8x6,code/match_pairs_ad.csv,True,139,not selected,104
+A-C,162,199,996,954,429,14.1421,24,8x6,inputs/week4/match_pairs.csv,True,122,selected,73

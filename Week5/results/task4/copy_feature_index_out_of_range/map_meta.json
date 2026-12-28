@@ -1,0 +1,121 @@
+{
+  "map_name": "week5_initial_sparse_map",
+  "selected_pair": "A-C",
+  "keyframes": [
+    {
+      "label": "A",
+      "frame_index": 162,
+      "stamp_ns": 1797413041316726882,
+      "image": "images/frame_0162.png",
+      "image_sha256": "a00b1c9cc927b42c4ac7df671f97a2ef2d07de70857529689b1ba1d2c05c52d2",
+      "width": 640,
+      "height": 480,
+      "frame_id": "color0",
+      "K": [
+        573.6620483398438,
+        0.0,
+        326.9280090332031,
+        0.0,
+        573.2322998046875,
+        239.8734588623047,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distortion_model": "plumb_bob",
+      "descriptor_array": "features/descriptors.npz:frame_162",
+      "descriptor_rows": 996,
+      "pose_in_reference": "identity (reference camera)"
+    },
+    {
+      "label": "C",
+      "frame_index": 199,
+      "stamp_ns": 1797413044307722123,
+      "image": "images/frame_0199.png",
+      "image_sha256": "28e73ee6be326123454cfddc8908fd43e386f9cb22a4385ec3051b23c1b38d8e",
+      "width": 640,
+      "height": 480,
+      "frame_id": "color0",
+      "K": [
+        573.6620483398438,
+        0.0,
+        326.9280090332031,
+        0.0,
+        573.2322998046875,
+        239.8734588623047,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distortion_model": "plumb_bob",
+      "descriptor_array": "features/descriptors.npz:frame_199",
+      "descriptor_rows": 954,
+      "R_cam2_from_cam1": [
+        [
+          0.9999988321152207,
+          -0.0004283765623097224,
+          0.0014670588657381418
+        ],
+        [
+          0.00042761348255126503,
+          0.9999997731565394,
+          0.0005204167365032061
+        ],
+        [
+          -0.0014672814672779474,
+          -0.0005197887945656454,
+          0.9999987884516185
+        ]
+      ],
+      "t_cam2_from_cam1": [
+        0.003921752348176109,
+        -0.2381953058032619,
+        -0.9712093575289573
+      ],
+      "camera_center_in_reference": [
+        -0.005244929734928498,
+        0.23769210801578275,
+        0.971326388243977
+      ]
+    }
+  ],
+  "reference_frame": "camera A (frame 162)",
+  "pose_direction": "X_2 = R X_1 + t, X_1 in camera A frame, X_2 in camera C frame; second camera center in camera A frame = -R^T t",
+  "scale_convention": "monocular relative scale: ||t|| = 1, coordinates are not meters",
+  "coordinate_convention": "observations compared in undistorted pixel coordinates; stored uv are original pixels; D is all zero so they coincide",
+  "filters": {
+    "essential_ransac_threshold_px": 1.0,
+    "parallax_min_deg": 1.0,
+    "reprojection_max_px_per_image": 2.0,
+    "homogeneous_denominator_min_abs": 1e-06
+  },
+  "files": {
+    "map_points.npz": "point_id (N,), xyz (N,3), quality (N,6)",
+    "observations.npz": "one row per observation: point_id, frame_index, feature_index, uv",
+    "features/descriptors.npz": "descriptor rows of the same Week4 extraction, indexed by feature_index"
+  },
+  "correspondence_rule": [
+    "map_points.point_id[i] 对应 xyz[i] 和 quality[i]",
+    "observations 中 point_id 等于某地图点编号的行是该点的观测；合格地图点必须恰有 frame 162 和 frame 199 各一条",
+    "feature_index 是该帧描述子数组的行号，也是关键点数组的行号",
+    "描述子字节 = features/descriptors.npz 中 frame_<frame_index>[feature_index]",
+    "source_row 是 match_pairs.csv 的数据行号（从 0 开始），CSV 文件行号 = source_row + 2"
+  ],
+  "num_points": 122,
+  "num_observations": 244,
+  "source_results": "results/task3/parallax_before/points_a_c.csv"
+}

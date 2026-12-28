@@ -1,0 +1,115 @@
+{
+  "purpose": "Week5 任务1 补充清单：只新建 D，A/B/C 沿用 Week4 同一次运行的结果",
+  "bag_file": "project1_camera_loop.bag",
+  "bag_sha256": "800e211820b4312325470c9653a8589960d1f41782dc99062a236a093c36ea1f",
+  "image_topic": "/ascamera_hp60c_ln_1/rgb/image0",
+  "camera_info_topic": "/ascamera_hp60c_ln_1/rgb/camera_info",
+  "pairing": "header.stamp exact match",
+  "software": {
+    "python": "3.8.10",
+    "opencv": "4.2.0",
+    "numpy": "1.17.4"
+  },
+  "orb_params": {
+    "nfeatures": 1000,
+    "scaleFactor": 1.2000000476837158,
+    "nlevels": 8,
+    "edgeThreshold": 31,
+    "firstLevel": 0,
+    "WTA_K": 2,
+    "scoreType": 0,
+    "patchSize": 31,
+    "fastThreshold": 20
+  },
+  "week4_orb_params": {
+    "nfeatures": 1000,
+    "scaleFactor": 1.2000000476837158,
+    "nlevels": 8,
+    "edgeThreshold": 31,
+    "firstLevel": 0,
+    "WTA_K": 2,
+    "scoreType": 0,
+    "patchSize": 31,
+    "fastThreshold": 20
+  },
+  "matching_rule": "Hamming via numpy xor+unpackbits; nearest by argmin (tie -> smaller index); keep bidirectional consistency only",
+  "reused_week4_inputs": {
+    "frames.json": {
+      "week5_copy": "inputs/week4/frames.json",
+      "sha256": "9611cab3d586725fd3837e71c13e024cf176ffaf2034cd28abacfc68d09a9ee0"
+    },
+    "orb_features_abc.npz": {
+      "week5_copy": "inputs/week4/orb_features_abc.npz",
+      "sha256": "4206d35a49d399db061dcd4fc325ec407e2380577cca2f01894cf261cc1d983c"
+    },
+    "match_pairs.csv": {
+      "week5_copy": "inputs/week4/match_pairs.csv",
+      "sha256": "17c28014d6a3d29b3f09f6cee4fe07251c8be619992b62cffd73c00eb036426c"
+    },
+    "match_pairs_ab.csv": {
+      "week5_copy": "inputs/week4/match_pairs_ab.csv",
+      "sha256": "94c559e4a72ab41b329a27bba98d6ddbd84324ba097e5ec17587cc5e32176485"
+    },
+    "frames/frame_0162.png": {
+      "week5_copy": "inputs/week4/frames/frame_0162.png",
+      "sha256": "a00b1c9cc927b42c4ac7df671f97a2ef2d07de70857529689b1ba1d2c05c52d2"
+    },
+    "frames/frame_0174.png": {
+      "week5_copy": "inputs/week4/frames/frame_0174.png",
+      "sha256": "f7200f376481631c312b63312efdae47aae13c7008206a2bff39e8ee2a75e817"
+    },
+    "frames/frame_0199.png": {
+      "week5_copy": "inputs/week4/frames/frame_0199.png",
+      "sha256": "28e73ee6be326123454cfddc8908fd43e386f9cb22a4385ec3051b23c1b38d8e"
+    }
+  },
+  "D": {
+    "frame_index": 186,
+    "header_seq": 17657,
+    "image_path": "code/frames/frame_0186.png",
+    "image_sha256": "7dad1e501bb08abe46739a8e783b6870c3cc1668b87658f063ae0ce547ae7c2f",
+    "png_lossless_verified": true,
+    "keypoints_image_path": "imgs/frame_0186_D_keypoints.png",
+    "stamp_ns": 1797413043260628194,
+    "width": 640,
+    "height": 480,
+    "encoding": "bgr8",
+    "frame_id": "color0",
+    "camera_info_frame_id": "color0",
+    "camera_info_stamp_ns": 1797413043260628194,
+    "K": [
+      573.6620483398438,
+      0.0,
+      326.9280090332031,
+      0.0,
+      573.2322998046875,
+      239.8734588623047,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "D_coeffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "distortion_model": "plumb_bob",
+    "num_keypoints": 972,
+    "descriptor_shape": [
+      972,
+      32
+    ],
+    "descriptor_dtype": "uint8",
+    "features_npz": "code/orb_features_d.npz"
+  },
+  "orb_params_equal_week4": true,
+  "A_D_match": {
+    "table": "code/match_pairs_ad.csv",
+    "candidates_file": "code/candidates_ad.csv",
+    "candidates": 996,
+    "kept": 479,
+    "displacement_median_px": 10.573339462280273
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "bag_file": "project1_camera_loop.bag",
+  "bag_sha256": "800e211820b4312325470c9653a8589960d1f41782dc99062a236a093c36ea1f",
+  "image_topic": "/ascamera_hp60c_ln_1/rgb/image0",
+  "camera_info_topic": "/ascamera_hp60c_ln_1/rgb/camera_info",
+  "image_count": 1248,
+  "camera_info_count": 1249,
+  "images_without_camera_info": [],
+  "camera_info_without_image_stamps_ns": [
+    1797413128897752394
+  ],
+  "pairing": "header.stamp exact match",
+  "software": {
+    "python": "3.8.10",
+    "opencv": "4.2.0",
+    "numpy": "1.17.4",
+    "ros": "ROS 1 Noetic (Docker osrf/ros:noetic-desktop-full)"
+  },
+  "orb_params": {
+    "nfeatures": 1000,
+    "scaleFactor": 1.2000000476837158,
+    "nlevels": 8,
+    "edgeThreshold": 31,
+    "firstLevel": 0,
+    "WTA_K": 2,
+    "scoreType": 0,
+    "patchSize": 31,
+    "fastThreshold": 20
+  },
+  "frames": {
+    "A": {
+      "frame_index": 162,
+      "header_seq": 17633,
+      "image_path": "code/frames/frame_0162.png",
+      "image_sha256": "a00b1c9cc927b42c4ac7df671f97a2ef2d07de70857529689b1ba1d2c05c52d2",
+      "png_lossless_verified": true,
+      "keypoints_image_path": "imgs/frame_0162_A_keypoints.png",
+      "stamp_ns": 1797413041316726882,
+      "width": 640,
+      "height": 480,
+      "encoding": "bgr8",
+      "frame_id": "color0",
+      "camera_info_frame_id": "color0",
+      "camera_info_stamp_ns": 1797413041316726882,
+      "K": [
+        573.6620483398438,
+        0.0,
+        326.9280090332031,
+        0.0,
+        573.2322998046875,
+        239.8734588623047,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distortion_model": "plumb_bob",
+      "num_keypoints": 996,
+      "descriptor_shape": [
+        996,
+        32
+      ],
+      "descriptor_dtype": "uint8"
+    },
+    "B": {
+      "frame_index": 174,
+      "header_seq": 17645,
+      "image_path": "code/frames/frame_0174.png",
+      "image_sha256": "f7200f376481631c312b63312efdae47aae13c7008206a2bff39e8ee2a75e817",
+      "png_lossless_verified": true,
+      "keypoints_image_path": "imgs/frame_0174_B_keypoints.png",
+      "stamp_ns": 1797413042288473581,
+      "width": 640,
+      "height": 480,
+      "encoding": "bgr8",
+      "frame_id": "color0",
+      "camera_info_frame_id": "color0",
+      "camera_info_stamp_ns": 1797413042288473581,
+      "K": [
+        573.6620483398438,
+        0.0,
+        326.9280090332031,
+        0.0,
+        573.2322998046875,
+        239.8734588623047,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distortion_model": "plumb_bob",
+      "num_keypoints": 984,
+      "descriptor_shape": [
+        984,
+        32
+      ],
+      "descriptor_dtype": "uint8"
+    },
+    "C": {
+      "frame_index": 199,
+      "header_seq": 17670,
+      "image_path": "code/frames/frame_0199.png",
+      "image_sha256": "28e73ee6be326123454cfddc8908fd43e386f9cb22a4385ec3051b23c1b38d8e",
+      "png_lossless_verified": true,
+      "keypoints_image_path": "imgs/frame_0199_C_keypoints.png",
+      "stamp_ns": 1797413044307722123,
+      "width": 640,
+      "height": 480,
+      "encoding": "bgr8",
+      "frame_id": "color0",
+      "camera_info_frame_id": "color0",
+      "camera_info_stamp_ns": 1797413044307722123,
+      "K": [
+        573.6620483398438,
+        0.0,
+        326.9280090332031,
+        0.0,
+        573.2322998046875,
+        239.8734588623047,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distortion_model": "plumb_bob",
+      "num_keypoints": 954,
+      "descriptor_shape": [
+        954,
+        32
+      ],
+      "descriptor_dtype": "uint8"
+    }
+  },
+  "keypoint_draw_style": "DEFAULT + filled circle r=2 (not DRAW_RICH_KEYPOINTS)",
+  "keypoint_draw_style_before": "DRAW_MATCHES_FLAGS_DRAW_RICH_KEYPOINTS"
+}

@@ -1,0 +1,7 @@
+selected pair A-199, source results/task3/parallax_before
+finite points before filtering (pose inliers, finite): 231  kept: 122
+before-filter finite coordinate range X [-3.83 14.46] Y [-4.61  9.3 ] Z [ 5.03 49.55]
+PLY results/task3/selected_map/map_points_a_c.ply header vertex 122 body lines 122 kept 122 equal: True
+PLY coordinates max abs diff vs kept points: 4.992e-07
+camera2 center -R^T t = [-0.005245, 0.237692, 0.971326]  optical axis cam2 in cam1 = [-0.001467, -0.00052, 0.999999]
+spot check: {"row": 195, "csv_line": 197, "idx_a": 402, "idx_b": 484, "W": -0.08709786606248046, "X_recomputed": [4.11176736471389, 2.238003793357055, 10.435795132974146], "X_saved": [4.111767, 2.238004, 10.435795], "depth_cam1": 10.435795132974146, "depth_cam2": 9.457376722628501, "observation1_undist": [552.9600219726562, 362.8800048828125], "projection1": [552.9543787235839, 362.8057361915225], "err1_px": 0.0744827816748424, "observation2_undist": [577.4400024414062, 361.44000244140625], "projection2": [577.4461720200796, 361.5219506557601], "err2_px": 0.08218012860050393, "saved_err1_px": 0.0745, "saved_err2_px": 0.0822, "parallax_deg": 1.9916, "status": "kept"}

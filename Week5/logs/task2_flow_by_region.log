@@ -1,0 +1,21 @@
+== a_b
+  left u<200     n=207 median du  -8.96 dv -11.52
+  mid 200-440    n=204 median du   1.00 dv  -2.99
+  right u>=440   n=115 median du   5.97 dv  -2.49
+  top v<160      n= 81 median du  -8.00 dv -15.00
+  mid v160-320   n=231 median du   0.00 dv  -8.29
+  bottom v>=320  n=214 median du   1.20 dv  -2.49
+== a_d
+  left u<200     n=171 median du -19.93 dv -21.15
+  mid 200-440    n=211 median du   1.20 dv  -2.99
+  right u>=440   n= 97 median du   9.95 dv  -2.02
+  top v<160      n= 62 median du -11.46 dv -18.04
+  mid v160-320   n=214 median du   0.00 dv  -9.28
+  bottom v>=320  n=203 median du   1.44 dv  -2.40
+== a_c
+  left u<200     n=138 median du -31.70 dv -32.26
+  mid 200-440    n=198 median du   1.20 dv  -1.32
+  right u>=440   n= 93 median du  14.11 dv  -1.44
+  top v<160      n= 55 median du  -6.49 dv  30.39
+  mid v160-320   n=203 median du   1.00 dv  -7.17
+  bottom v>=320  n=171 median du   1.44 dv  -1.00

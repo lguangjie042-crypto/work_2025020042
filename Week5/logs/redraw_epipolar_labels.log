@@ -1,0 +1,23 @@
+epipole in image C (undistorted px): [324.61, 380.46]
+image A row 213 label offset (7, -5)
+image A row 219 label offset (7, -5)
+image A row 99 label offset (7, -5)
+image A row 362 label offset (7, -5)
+image A row 89 label offset (7, 16)
+image A row 328 label offset (7, -5)
+image A row 124 label offset (7, -5)
+image A row 378 label offset (7, -5)
+image A row 105 label offset (7, -5)
+image A row 285 label offset (-40, -5)
+row 213 label at (653, 43) distance 0.5662
+row 219 label at (1173, 150) distance 0.0614
+row 99 label at (643, 190) distance 0.3787
+row 362 label at (929, 51) distance 0.5327
+row 89 label at (1169, 173) distance 0.6115
+row 328 label at (654, 406) distance 1.3613
+row 124 label at (1141, 52) distance 0.2906
+row 378 label at (653, 376) distance 0.7608
+row 105 label at (661, 154) distance 349.6084
+row 285 label at (1082, 75) distance 0.7876
+overlapping label pairs on image C: []
+wrote /root/Week5/imgs/task2_epipolar_A_C.png (630, 1280, 3)

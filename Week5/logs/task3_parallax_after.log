@@ -1,0 +1,26 @@
+OpenCV 4.2.0 numpy 1.17.4
+output dir: results/task3/parallax_after  parallax lower bound: 2.00 deg; reprojection max: 2.0 px per image; |W| > 1e-06
+[A-B] matches 526 -> E inliers 393 -> pose inliers 393 -> |W| ok 393 -> finite 393 -> positive depth 393 -> parallax>=2.00 393 -> reproj<=2.0 393
+   status counts: {'kept': 393, 'essential_ransac_outlier': 133}
+   parallax finite pose inliers: {'n': 393, 'min': 2.354725388052356, 'median': 6.682246430905262, 'mean': 6.293673937522536, 'p90': 7.268980963219538, 'max': 7.574795204765338}
+   parallax kept: {'n': 393, 'min': 2.354725388052356, 'median': 6.682246430905262, 'mean': 6.293673937522536, 'p90': 7.268980963219538, 'max': 7.574795204765338}
+   reproj err img1 positive-depth: {'n': 393, 'min': 1.855534712826545e-09, 'median': 0.2728277663247877, 'mean': 0.2900572614395129, 'p90': 0.562001800382631, 'max': 0.7155898358380363}
+   reproj err img2 positive-depth: {'n': 393, 'min': 1.889895146697899e-09, 'median': 0.2801124193796674, 'mean': 0.2951344295324308, 'p90': 0.5651326559463133, 'max': 0.7076006910011973}
+   depth cam1 kept (relative): {'n': 393, 'min': 6.18892584782869, 'median': 8.470418076691724, 'mean': 8.506134792370338, 'p90': 9.358634195254277, 'max': 20.26521282446016}
+   grid on A: pose inliers 19/48, kept 19/48
+[A-D] matches 479 -> E inliers 343 -> pose inliers 192 -> |W| ok 192 -> finite 192 -> positive depth 192 -> parallax>=2.00 104 -> reproj<=2.0 104
+   status counts: {'parallax_below_2.00deg': 88, 'recoverpose_cheirality_rejected': 151, 'essential_ransac_outlier': 136, 'kept': 104}
+   parallax finite pose inliers: {'n': 192, 'min': 0.0612549807202427, 'median': 2.1793593661377786, 'mean': 1.8907828008757852, 'p90': 3.054220569960086, 'max': 4.398680172002552}
+   parallax kept: {'n': 104, 'min': 2.097821732148613, 'median': 2.7310413377718534, 'mean': 2.7530807447141568, 'p90': 3.3639188584809783, 'max': 4.398680172002552}
+   reproj err img1 positive-depth: {'n': 192, 'min': 7.535436931181958e-10, 'median': 0.3115170552699985, 'mean': 0.30999096646991275, 'p90': 0.605975655708738, 'max': 0.6761471290937476}
+   reproj err img2 positive-depth: {'n': 192, 'min': 8.536687057619901e-10, 'median': 0.3302419854899643, 'mean': 0.33694415212905465, 'p90': 0.6454228445260739, 'max': 0.7392776110114152}
+   depth cam1 kept (relative): {'n': 104, 'min': 7.2666518474320085, 'median': 9.248836826990262, 'mean': 9.491640802353992, 'p90': 11.396129759089122, 'max': 12.735939371605324}
+   grid on A: pose inliers 16/48, kept 8/48
+[A-C] matches 429 -> E inliers 279 -> pose inliers 231 -> |W| ok 231 -> finite 231 -> positive depth 231 -> parallax>=2.00 73 -> reproj<=2.0 73
+   status counts: {'parallax_below_2.00deg': 158, 'recoverpose_cheirality_rejected': 48, 'essential_ransac_outlier': 150, 'kept': 73}
+   parallax finite pose inliers: {'n': 231, 'min': 0.059885048827108996, 'median': 1.1983403523811818, 'mean': 1.7785925235496658, 'p90': 4.890437710781287, 'max': 6.363170323468891}
+   parallax kept: {'n': 73, 'min': 2.0169620604047753, 'median': 4.4971284262906766, 'mean': 4.17032144228488, 'p90': 5.316462319590082, 'max': 6.363170323468891}
+   reproj err img1 positive-depth: {'n': 231, 'min': 0.0, 'median': 0.3031795458756536, 'mean': 0.3079590381545196, 'p90': 0.5660439133668764, 'max': 0.6855766136424036}
+   reproj err img2 positive-depth: {'n': 231, 'min': 5.684341886080802e-14, 'median': 0.3287131957280961, 'mean': 0.3403381802904276, 'p90': 0.6586651770858166, 'max': 0.7920099458641331}
+   depth cam1 kept (relative): {'n': 73, 'min': 5.02676591820727, 'median': 5.734385468256244, 'mean': 6.435820278351524, 'p90': 9.697240645579171, 'max': 11.001812514076283}
+   grid on A: pose inliers 17/48, kept 7/48

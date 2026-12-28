@@ -1,0 +1,46 @@
+[
+  {
+    "case": "normal_map",
+    "map": "map",
+    "expected": "accepted",
+    "actual": "accepted",
+    "exit_code": 0
+  },
+  {
+    "case": "feature_index_out_of_range",
+    "map": "results/task4/copy_feature_index_out_of_range",
+    "point_id": 0,
+    "error_field": "observations.feature_index[frame 199]",
+    "changed_from": 296,
+    "changed_to": 954,
+    "expected": "rejected",
+    "actual": "rejected",
+    "exit_code": 2,
+    "output": "REJECTED /root/Week5/results/task4/copy_feature_index_out_of_range\n   {\"point_id\": 0, \"field\": \"observations.feature_index[frame 199]\", \"error\": \"feature_index_out_of_range\", \"value\": 954, \"descriptor_rows\": 954}\n  get_point raised MapError: point_id=0 field=observations.feature_index[frame 199] error=feature_index_out_of_range\n"
+  },
+  {
+    "case": "missing_observation",
+    "map": "results/task4/copy_missing_observation",
+    "point_id": 1,
+    "error_field": "observations[frame 162]",
+    "removed": {
+      "point_id": 1,
+      "frame_index": 162,
+      "feature_index": 48,
+      "uv": [
+        128.0,
+        227.0
+      ]
+    },
+    "expected": "rejected",
+    "actual": "rejected",
+    "exit_code": 2,
+    "output": "REJECTED /root/Week5/results/task4/copy_missing_observation\n   {\"point_id\": 1, \"field\": \"observations[frame 162]\", \"error\": \"missing_observation\"}\n  get_point raised MapError: point_id=1 field=observations[frame 162] error=missing_observation\n"
+  },
+  {
+    "case": "normal_map_after_copies",
+    "expected": "accepted",
+    "actual": "accepted",
+    "exit_code": 0
+  }
+]
